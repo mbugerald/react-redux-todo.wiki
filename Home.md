@@ -1,0 +1,4 @@
+# Basic React Redux TodosApp
+This is an application built with ReactJS and Redux, purposefully to ADD, DELETE and UPDATE asigned set of tasks and is linked to an application programing interface: https://github.com/mbugerald/flask-api.
+![react-redux](https://www.baptiste-donaux.fr/react-redux-concept/react-redux.png)
+## This application stands as part of an existing project GUI and is linked with a python flask-api permitting it to interact with the database. It uses most of HTTP request for data transaction *PUT, GET, DELETE, POST* and more. It is opened for further development for all developers. 
